@@ -1,3 +1,112 @@
 {
-  "skills": {}
+  "skills": {
+    "skills/matt-engineering/code-review": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/code-review",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/codebase-design": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/codebase-design",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/diagnosing-bugs": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/diagnosing-bugs",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/domain-modeling": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/domain-modeling",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/grill-with-docs": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/grill-with-docs",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/implement": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/implement",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/implement-spec": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/implement-spec",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/improve-codebase-architecture": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/improve-codebase-architecture",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/pr": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/pr",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/prototype": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/prototype",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/research": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/research",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/retro": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/retro",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/tdd": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/tdd",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/to-spec": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/to-spec",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/to-tickets": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/to-tickets",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/triage": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/triage",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/wayfinder": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/wayfinder",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    },
+    "skills/matt-engineering/wizard": {
+      "repo": "mattpocock/skills",
+      "ref": "main",
+      "path": "skills/engineering/wizard",
+      "commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
+    }
+  }
 }

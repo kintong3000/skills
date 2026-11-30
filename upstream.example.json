@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "repo": "mattpocock/skills",
+      "category": "matt-engineering",
+      "skills": "*",
+      "path": "skills/engineering",
+      "exclude": ["ask-matt", "setup-matt-pocock-skills"]
+    },
+    {
+      "repo": "mattpocock/skills",
+      "category": "matt-productivity",
+      "skills": "*",
+      "path": "skills/productivity"
+    },
+    {
+      "repo": "anthropics/skills",
+      "ref": "main",
+      "category": "anthropic",
+      "skills": [
+        "skills/skill-creator",
+        "skills/frontend-design",
+        "skills/mcp-builder"
+      ]
+    }
+  ]
+}

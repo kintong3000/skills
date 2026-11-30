@@ -10,6 +10,30 @@
       "skills": [
         "./skills/dev/git-commit"
       ]
+    },
+    {
+      "name": "matt-engineering",
+      "source": "./",
+      "skills": [
+        "./skills/matt-engineering/code-review",
+        "./skills/matt-engineering/codebase-design",
+        "./skills/matt-engineering/diagnosing-bugs",
+        "./skills/matt-engineering/domain-modeling",
+        "./skills/matt-engineering/grill-with-docs",
+        "./skills/matt-engineering/implement",
+        "./skills/matt-engineering/implement-spec",
+        "./skills/matt-engineering/improve-codebase-architecture",
+        "./skills/matt-engineering/pr",
+        "./skills/matt-engineering/prototype",
+        "./skills/matt-engineering/research",
+        "./skills/matt-engineering/retro",
+        "./skills/matt-engineering/tdd",
+        "./skills/matt-engineering/to-spec",
+        "./skills/matt-engineering/to-tickets",
+        "./skills/matt-engineering/triage",
+        "./skills/matt-engineering/wayfinder",
+        "./skills/matt-engineering/wizard"
+      ]
     }
   ]
 }
