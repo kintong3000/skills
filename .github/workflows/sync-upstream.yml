@@ -1,0 +1,29 @@
+name: Sync upstream skills
+
+on:
+  schedule:
+    - cron: '0 2 * * 1'    # 每週一 02:00 UTC
+  workflow_dispatch:        # 也可以在 Actions 頁面手動觸發
+  push:
+    paths: ['upstream.json']  # 改了 upstream.json 就立即同步
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/sync-upstream.mjs
+      # 有變化就開 PR，你審核合併後用戶才會收到更新
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/sync-upstream
+          title: 'chore: sync upstream skills'
+          commit-message: 'chore: sync upstream skills'
+          body: '自動同步 upstream.json 中的第三方 skill。請檢查 diff 後合併。'
+          delete-branch: true

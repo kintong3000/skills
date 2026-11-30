@@ -1,0 +1,15 @@
+{
+  "name": "kintong3000-skills",
+  "owner": {
+    "name": "kintong3000"
+  },
+  "plugins": [
+    {
+      "name": "dev",
+      "source": "./",
+      "skills": [
+        "./skills/dev/git-commit"
+      ]
+    }
+  ]
+}
