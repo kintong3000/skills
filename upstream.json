@@ -2,10 +2,8 @@
   "sources": [
     {
       "repo": "mattpocock/skills",
-      "category": "matt-engineering",
-      "skills": "*",
-      "path": "skills/engineering",
-      "exclude": ["ask-matt", "setup-matt-pocock-skills"]
+      "category": "mattpocock-skills",
+      "skills": "*"
     }
   ]
 }
