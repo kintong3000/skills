@@ -74,9 +74,10 @@ try {
     }
   }
   // ── 重名處理：skill 名必須全倉庫唯一，否則 CLI 安裝時會互相覆蓋 ──
-  // 優先級：自己的 skill > 上次已用這個名字同步過的 > upstream.json 裡排在前面的
-  // 搶不到名字的第三方 skill 改名為 <倉庫作者>-<原名>，例如 emilkowalski-prototype
-  const taken = new Map();   // name → 佔用者描述
+  // 自己的 skill 永遠保留原名。
+  // 第三方 skill 只要和任何 skill 重名（自己的或其他第三方的），所有重名的第三方 skill
+  // 都改名為 <倉庫作者>-<原名>，例如 mattpocock-prototype 和 emilkowalski-prototype
+  const taken = new Map();   // name → 佔用者描述（自己的 skill）
   if (existsSync(join(ROOT, 'skills'))) {
     for (const cat of readdirSync(join(ROOT, 'skills'), { withFileTypes: true })) {
       if (!cat.isDirectory()) continue;
@@ -90,17 +91,22 @@ try {
       }
     }
   }
-  const keptBefore = (c) => !!prevLock.skills[`skills/${c.category}/${c.name}`];
-  const ordered = [...candidates.filter(keptBefore), ...candidates.filter((c) => !keptBefore(c))];
-  for (const c of ordered) {
-    let finalName = c.name;
-    if (taken.has(finalName)) {
-      finalName = `${c.owner}-${c.name}`;
-      if (taken.has(finalName)) {
-        errors.push(`重名 skill "${c.name}"：改名為 "${finalName}" 後仍與 ${taken.get(finalName)} 衝突（用 exclude 排除其中一個）`);
-        continue;
-      }
-      c.renamedFrom = c.name;
+  const countByName = new Map();
+  for (const c of candidates) countByName.set(c.name, (countByName.get(c.name) ?? 0) + 1);
+  for (const c of candidates) {
+    const conflict = taken.has(c.name) || countByName.get(c.name) > 1;
+    c.finalName = conflict ? `${c.owner}-${c.name}` : c.name;
+    if (conflict) c.renamedFrom = c.name;
+  }
+  // 改名後再檢查一次：例如同一作者兩個同名 skill，或者改名後撞上別的 skill
+  const finalCount = new Map();
+  for (const c of candidates) finalCount.set(c.finalName, (finalCount.get(c.finalName) ?? 0) + 1);
+  for (const c of candidates) {
+    const finalName = c.finalName;
+    if (taken.has(finalName) || finalCount.get(finalName) > 1) {
+      const other = taken.get(finalName) ?? '另一個同名的第三方 skill';
+      errors.push(`重名 skill "${finalName}"（${c.entry.repo}/${c.entry.path}）與 ${other} 衝突（用 exclude 排除其中一個）`);
+      continue;
     }
     const rel = `skills/${c.category}/${finalName}`;
     taken.set(finalName, `${rel}（來自 ${c.entry.repo}）`);

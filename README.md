@@ -116,12 +116,16 @@ npx skills@latest update -g  # 只更新全局安装的
 
 整个仓库内 skill 名必须唯一，否则 CLI 安装时会互相覆盖。遇到重名时，同步脚本会**自动改名**：
 
-- 抢不到名字的第三方 skill 改名为 `<仓库作者>-<原名>`，例如 `emilkowalski/skills` 的 `prototype` → `emilkowalski-prototype`。
-- 谁保留原名，按优先级决定：**自己的 skill** > **之前已经用这个名字同步过的** > **`upstream.json` 里排在前面的**。所以已经发布的名字不会因为调整 `upstream.json` 的顺序而变化。
+- **自己的 skill 永远保留原名。**
+- **第三方 skill 只要发生重名，所有重名的第三方 skill 都改名为 `<仓库作者>-<原名>`**，不管和谁冲突（自己的 skill，或者其他第三方 skill）。例如 `mattpocock/skills` 和 `emilkowalski/skills` 都有 `prototype`，结果是 `mattpocock-prototype` 和 `emilkowalski-prototype`。
+- 结果和 `upstream.json` 里的顺序无关。
 - 改名会同步改写该 skill 的 `SKILL.md` 里的 `name`，并在 `upstream.lock.json` 里记录 `renamedFrom`。
-- 改名后仍然冲突时，同步会中止，这时需要用 `exclude` 排除其中一个。
+- 改名后仍然冲突时（例如同一个作者有两个同名 skill），同步会中止，这时需要用 `exclude` 排除其中一个。
 
-注意：如果你新建的 skill 和已经同步的第三方 skill 同名，第三方那个会被改名。已经安装了它的用户，下次 `update` 拿到的会是你的同名 skill。
+注意：
+
+- 只改了 frontmatter 里的 `name`，skill 正文里提到的旧名字（例如「运行 `/prototype`」）不会改。
+- 已经发布的 skill 一旦因为新的重名被改名，已经安装了它的用户下次 `update` 时可能找不到它（CLI 按名字匹配），需要重新安装新名字。
 
 ### 常见写法
 
