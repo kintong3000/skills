@@ -5,6 +5,32 @@
   },
   "plugins": [
     {
+      "name": "design-emilkowalski-skills",
+      "source": "./",
+      "skills": [
+        "./skills/design-emilkowalski-skills/animate",
+        "./skills/design-emilkowalski-skills/animate-expo",
+        "./skills/design-emilkowalski-skills/animation-performance",
+        "./skills/design-emilkowalski-skills/animation-vocabulary",
+        "./skills/design-emilkowalski-skills/apple-design",
+        "./skills/design-emilkowalski-skills/ask-emil",
+        "./skills/design-emilkowalski-skills/ask-sonner",
+        "./skills/design-emilkowalski-skills/break-ui",
+        "./skills/design-emilkowalski-skills/choreograph",
+        "./skills/design-emilkowalski-skills/emil-design-eng",
+        "./skills/design-emilkowalski-skills/emilkowalski-prototype",
+        "./skills/design-emilkowalski-skills/find-animation-opportunities",
+        "./skills/design-emilkowalski-skills/gestures",
+        "./skills/design-emilkowalski-skills/improve-animations",
+        "./skills/design-emilkowalski-skills/learn-taste",
+        "./skills/design-emilkowalski-skills/mobile-native",
+        "./skills/design-emilkowalski-skills/pick-ui-library",
+        "./skills/design-emilkowalski-skills/remove-animations",
+        "./skills/design-emilkowalski-skills/review-animations",
+        "./skills/design-emilkowalski-skills/write-swift"
+      ]
+    },
+    {
       "name": "dev",
       "source": "./",
       "skills": [
