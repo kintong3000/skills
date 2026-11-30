@@ -33,7 +33,8 @@ function frontmatter(file) {
 }
 
 const tmps = [];
-const plan = [];       // { rel, from, entry }
+const candidates = []; // 發現的第三方 skill（尚未決定最終名字）
+const plan = [];       // { rel, name, from, tmp, entry }
 const licenses = [];   // { from, to }
 const errors = [];
 try {
@@ -65,20 +66,55 @@ try {
       if (excluded(skillPath, name)) continue;
       if (src.skills === '*' && fm.internal) continue;   // 尊重上游的 metadata.internal
       if (!/^[a-z0-9][a-z0-9._-]*$/i.test(name)) { errors.push(`${src.repo}/${skillPath}: 非法的 skill 名 "${name}"`); continue; }
-      const rel = `skills/${src.category}/${name}`;
-      if (existsSync(join(ROOT, rel)) && !prevLock.skills[rel]) { errors.push(`${rel} 已存在且不是同步來的（你自己的 skill？），拒絕覆蓋`); continue; }
-      if (plan.some((p) => p.rel === rel)) { errors.push(`${rel} 重複（上游可能有同名 skill，或 upstream.json 重複列出）`); continue; }
-      plan.push({ rel, from, tmp, entry: { repo: src.repo, ref, path: skillPath, commit } });
+      candidates.push({ name, category: src.category, owner: src.repo.split('/')[0].toLowerCase(), from, tmp,
+        entry: { repo: src.repo, ref, path: skillPath, commit } });
     }
     for (const lic of ['LICENSE', 'LICENSE.md', 'LICENSE.txt']) {
       if (existsSync(join(tmp, lic))) licenses.push({ from: join(tmp, lic), to: join(ROOT, 'licenses', src.repo.replace('/', '__'), lic) });
     }
   }
+  // ── 重名處理：skill 名必須全倉庫唯一，否則 CLI 安裝時會互相覆蓋 ──
+  // 優先級：自己的 skill > 上次已用這個名字同步過的 > upstream.json 裡排在前面的
+  // 搶不到名字的第三方 skill 改名為 <倉庫作者>-<原名>，例如 emilkowalski-prototype
+  const taken = new Map();   // name → 佔用者描述
+  if (existsSync(join(ROOT, 'skills'))) {
+    for (const cat of readdirSync(join(ROOT, 'skills'), { withFileTypes: true })) {
+      if (!cat.isDirectory()) continue;
+      for (const sk of readdirSync(join(ROOT, 'skills', cat.name), { withFileTypes: true })) {
+        const rel = `skills/${cat.name}/${sk.name}`;
+        // 自己的 skill：不是同步來的，並且確實有 SKILL.md
+        if (sk.isDirectory() && !prevLock.skills[rel] && existsSync(join(ROOT, rel, 'SKILL.md'))) {
+          if (taken.has(sk.name)) errors.push(`你自己的 skill 重名 "${sk.name}"：${taken.get(sk.name)} 和 ${rel}`);
+          else taken.set(sk.name, rel);
+        }
+      }
+    }
+  }
+  const keptBefore = (c) => !!prevLock.skills[`skills/${c.category}/${c.name}`];
+  const ordered = [...candidates.filter(keptBefore), ...candidates.filter((c) => !keptBefore(c))];
+  for (const c of ordered) {
+    let finalName = c.name;
+    if (taken.has(finalName)) {
+      finalName = `${c.owner}-${c.name}`;
+      if (taken.has(finalName)) {
+        errors.push(`重名 skill "${c.name}"：改名為 "${finalName}" 後仍與 ${taken.get(finalName)} 衝突（用 exclude 排除其中一個）`);
+        continue;
+      }
+      c.renamedFrom = c.name;
+    }
+    const rel = `skills/${c.category}/${finalName}`;
+    taken.set(finalName, `${rel}（來自 ${c.entry.repo}）`);
+    if (existsSync(join(ROOT, rel)) && !prevLock.skills[rel]) { errors.push(`${rel} 已存在且不是同步來的（你自己的 skill？），拒絕覆蓋`); continue; }
+    plan.push({ rel, name: finalName, from: c.from, tmp: c.tmp,
+      entry: c.renamedFrom ? { ...c.entry, renamedFrom: c.renamedFrom } : c.entry });
+  }
+  plan.sort((a, b) => a.rel.localeCompare(b.rel));
+
   if (errors.length) { console.error('同步中止，倉庫未改動：\n✗ ' + errors.join('\n✗ ')); process.exitCode = 1; }
   else {
     // ── 階段 2：寫入 ──
     const nextLock = { skills: {} };
-    for (const { rel, from, tmp, entry } of plan) {
+    for (const { rel, name, from, tmp, entry } of plan) {
       const dest = join(ROOT, rel);
       rmSync(dest, { recursive: true, force: true });
       cpSync(from, dest, {
@@ -88,9 +124,16 @@ try {
           return true;
         },
       });
+      // 改了名的 skill：同步改寫 SKILL.md frontmatter 裡的 name，CLI 按它識別 skill
+      if (entry.renamedFrom) {
+        const md = join(dest, 'SKILL.md');
+        writeFileSync(md, readFileSync(md, 'utf8').replace(
+          /^(---\r?\n[\s\S]*?)^name:.*$/m, (_, head) => `${head}name: ${name}`));
+      }
       nextLock.skills[rel] = entry;
       const changed = prevLock.skills[rel]?.commit !== entry.commit;
-      console.log(`${changed ? '↻' : '='} ${rel}  ←  ${entry.repo}@${entry.commit.slice(0, 7)}`);
+      const note = entry.renamedFrom ? `（重名，由 ${entry.renamedFrom} 改名）` : '';
+      console.log(`${changed ? '↻' : '='} ${rel}  ←  ${entry.repo}@${entry.commit.slice(0, 7)}${note}`);
     }
     for (const { from, to } of licenses) { mkdirSync(dirname(to), { recursive: true }); cpSync(from, to); }
     for (const rel of Object.keys(prevLock.skills)) {

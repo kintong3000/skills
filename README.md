@@ -112,6 +112,17 @@ npx skills@latest update -g  # 只更新全局安装的
 - 跳过上游标了 `metadata.internal: true` 的 skill。
 - 目标目录名取自 `SKILL.md` 里的 `name`。
 
+### 重名处理
+
+整个仓库内 skill 名必须唯一，否则 CLI 安装时会互相覆盖。遇到重名时，同步脚本会**自动改名**：
+
+- 抢不到名字的第三方 skill 改名为 `<仓库作者>-<原名>`，例如 `emilkowalski/skills` 的 `prototype` → `emilkowalski-prototype`。
+- 谁保留原名，按优先级决定：**自己的 skill** > **之前已经用这个名字同步过的** > **`upstream.json` 里排在前面的**。所以已经发布的名字不会因为调整 `upstream.json` 的顺序而变化。
+- 改名会同步改写该 skill 的 `SKILL.md` 里的 `name`，并在 `upstream.lock.json` 里记录 `renamedFrom`。
+- 改名后仍然冲突时，同步会中止，这时需要用 `exclude` 排除其中一个。
+
+注意：如果你新建的 skill 和已经同步的第三方 skill 同名，第三方那个会被改名。已经安装了它的用户，下次 `update` 拿到的会是你的同名 skill。
+
 ### 常见写法
 
 完整示例见 [`upstream.example.json`](upstream.example.json)。
@@ -149,7 +160,7 @@ GitHub Action 也会自动运行同步：每周一 02:00 UTC、push 时改动了
 
 ### 安全机制
 
-- **先检查，后写入。** 只要有一个错误（clone 失败、找不到 skill、重名、路径冲突），整个同步就会中止，仓库不会被改动。
+- **先检查，后写入。** 只要有一个错误（clone 失败、找不到 skill、改名后仍然重名、路径冲突），整个同步就会中止，仓库不会被改动。
 - **不会覆盖自己的 skill。** 如果目标目录已经存在，并且不在 `upstream.lock.json` 里，同步会拒绝覆盖。
 - **跳过上游的软链接**，并打印警告。
 
