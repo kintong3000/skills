@@ -5,6 +5,7 @@ on:
     - cron: '0 2 * * 1'    # 每週一 02:00 UTC
   workflow_dispatch:        # 也可以在 Actions 頁面手動觸發
   push:
+    branches: [main]
     paths: ['upstream.json']  # 改了 upstream.json 就立即同步
 
 permissions:
@@ -19,11 +20,18 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/sync-upstream.mjs
-      # 有變化就開 PR，你審核合併後用戶才會收到更新
+      - run: node scripts/gen-marketplace.mjs   # 自動合併不會觸發 gen-marketplace.yml，這裡先生成
+      # 有變化就開 PR 留下記錄，然後立即自動合併
       - uses: peter-evans/create-pull-request@v7
+        id: cpr
         with:
           branch: bot/sync-upstream
           title: 'chore: sync upstream skills'
           commit-message: 'chore: sync upstream skills'
-          body: '自動同步 upstream.json 中的第三方 skill。請檢查 diff 後合併。'
+          body: '自動同步 upstream.json 中的第三方 skill，由 Action 自動合併。'
           delete-branch: true
+      - name: Auto-merge PR
+        if: steps.cpr.outputs.pull-request-number != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr merge "${{ steps.cpr.outputs.pull-request-number }}" --squash --delete-branch

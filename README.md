@@ -160,7 +160,7 @@ node scripts/sync-upstream.mjs
 
 输出里 `↻` 表示有更新，`=` 表示没有变化，`✗ 已移除` 表示已经不在 `upstream.json` 里的 skill 被删除了。
 
-GitHub Action 也会自动运行同步：每周一 02:00 UTC、push 时改动了 `upstream.json`，或者在 Actions 页面手动触发。有变化就开一个 PR，**合并之后用户才会收到更新**。
+GitHub Action 也会自动运行同步：每周一 02:00 UTC、push 到 main 时改动了 `upstream.json`，或者在 Actions 页面手动触发。有变化就开一个 PR 并**立即自动合并**（squash），PR 只用来留记录。
 
 ### 安全机制
 
@@ -173,17 +173,17 @@ GitHub Action 也会自动运行同步：每周一 02:00 UTC、push 时改动了
 - **不要手改同步来的目录**，下次同步会被覆盖。想改的话，复制到自己的分类下并改名，再从 `upstream.json` 里删掉原来那一项。
 - **许可证。** 重新分发前先确认上游允许。上游根目录的 LICENSE 会被复制到 `licenses/`。有些仓库的 skill 各自带许可证，而且不一定都是开源的，例如 `anthropics/skills` 里的 docx、pdf、pptx、xlsx。这类仓库用路径列表挑选，不要用 `"*"`。
 - **注意依赖。** 有的 skill 会调用另一个 skill，例如 `grill-me` 会调用 `grilling`，要把它们一起同步。
-- **`"*"` 会自动带入上游新增的 skill。** 合并同步 PR 前先看一下 diff。
+- **`"*"` 会自动带入上游新增的 skill。** 同步 PR 会自动合并，可以事后在 PR 列表里查看 diff。
 - **`upstream.lock.json` 必须提交。** 丢失后同步会拒绝覆盖已有目录。修复方法：删掉同步来的目录，再运行一次同步。
 
 ## GitHub Actions
 
 | Workflow | 触发 | 作用 |
 |---|---|---|
-| `sync-upstream.yml` | 每周一 02:00 UTC / 改动 `upstream.json` / 手动 | 同步第三方 skill，有变化就开 PR |
+| `sync-upstream.yml` | 每周一 02:00 UTC / 改动 `upstream.json` / 手动 | 同步第三方 skill，有变化就开 PR 并自动合并 |
 | `gen-marketplace.yml` | push 时改动了 `skills/**` | 重新生成 `marketplace.json`，有变化就自动提交 |
 
-要让同步 Action 能开 PR，需要在仓库设置里打开：**Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**。
+要让同步 Action 能开 PR 并合并，需要在仓库设置里打开：**Settings → Actions → General → Workflow permissions 选 Read and write，并勾选 Allow GitHub Actions to create and approve pull requests**。如果 main 开了分支保护（要求审核或状态检查），自动合并会失败，需要放宽保护规则。
 
 ## 常见问题
 
