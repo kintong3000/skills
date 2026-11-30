@@ -94,7 +94,15 @@ try {
     }
     for (const { from, to } of licenses) { mkdirSync(dirname(to), { recursive: true }); cpSync(from, to); }
     for (const rel of Object.keys(prevLock.skills)) {
-      if (!nextLock.skills[rel]) { rmSync(join(ROOT, rel), { recursive: true, force: true }); console.log(`✗ 已移除 ${rel}`); }
+      if (!nextLock.skills[rel]) {
+        rmSync(join(ROOT, rel), { recursive: true, force: true });
+        console.log(`✗ 已移除 ${rel}`);
+        // 分類目錄空了就一起刪掉（例如改了 category 之後的舊目錄）
+        const categoryDir = dirname(join(ROOT, rel));
+        if (existsSync(categoryDir) && readdirSync(categoryDir).filter((f) => f !== '.DS_Store').length === 0) {
+          rmSync(categoryDir, { recursive: true, force: true });
+        }
+      }
     }
     writeFileSync(LOCK, JSON.stringify(nextLock, null, 2) + '\n');
     execFileSync('node', [join(ROOT, 'scripts/gen-marketplace.mjs')], { stdio: 'inherit' });
