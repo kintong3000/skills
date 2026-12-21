@@ -29,6 +29,7 @@
         "./skills/design-emilkowalski-skills/pick-ui-library",
         "./skills/design-emilkowalski-skills/remove-animations",
         "./skills/design-emilkowalski-skills/review-animations",
+        "./skills/design-emilkowalski-skills/ui-research",
         "./skills/design-emilkowalski-skills/write-swift"
       ]
     },
@@ -44,12 +45,12 @@
       "source": "./",
       "skills": [
         "./skills/mattpocock-skills/ask-matt",
-        "./skills/mattpocock-skills/chief-of-staff",
         "./skills/mattpocock-skills/claude-handoff",
         "./skills/mattpocock-skills/code-review",
         "./skills/mattpocock-skills/codebase-design",
         "./skills/mattpocock-skills/diagnosing-bugs",
         "./skills/mattpocock-skills/domain-modeling",
+        "./skills/mattpocock-skills/ea",
         "./skills/mattpocock-skills/git-guardrails-claude-code",
         "./skills/mattpocock-skills/grill-me",
         "./skills/mattpocock-skills/grill-with-docs",
