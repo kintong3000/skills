@@ -1,378 +1,342 @@
 {
   "skills": {
-    "skills/design-emilkowalski-skills/animate": {
-      "repo": "emilkowalski/skills",
-      "ref": "main",
-      "path": "skills/animate",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
-    },
     "skills/design-emilkowalski-skills/animate-expo": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/animate-expo",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
-    },
-    "skills/design-emilkowalski-skills/animation-performance": {
-      "repo": "emilkowalski/skills",
-      "ref": "main",
-      "path": "skills/animation-performance",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/animation-vocabulary": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/animation-vocabulary",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/apple-design": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/apple-design",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/ask-emil": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/ask-emil",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/ask-sonner": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/ask-sonner",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/break-ui": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/break-ui",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/choreograph": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/choreograph",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/emil-design-eng": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/emil-design-eng",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/emilkowalski-prototype": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/prototype",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
       "renamedFrom": "prototype"
-    },
-    "skills/design-emilkowalski-skills/find-animation-opportunities": {
-      "repo": "emilkowalski/skills",
-      "ref": "main",
-      "path": "skills/find-animation-opportunities",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
     },
     "skills/design-emilkowalski-skills/fix-layout-shift": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/fix-layout-shift",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/gestures": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/gestures",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/improve-animations": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/improve-animations",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
-    },
-    "skills/design-emilkowalski-skills/interrupt-ui": {
-      "repo": "emilkowalski/skills",
-      "ref": "main",
-      "path": "skills/interrupt-ui",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/learn-taste": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/learn-taste",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/mobile-native": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/mobile-native",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/pick-ui-library": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/pick-ui-library",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
-    },
-    "skills/design-emilkowalski-skills/remove-animations": {
-      "repo": "emilkowalski/skills",
-      "ref": "main",
-      "path": "skills/remove-animations",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
-    },
-    "skills/design-emilkowalski-skills/review-animations": {
-      "repo": "emilkowalski/skills",
-      "ref": "main",
-      "path": "skills/review-animations",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/ui-research": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/ui-research",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/design-emilkowalski-skills/write-swift": {
       "repo": "emilkowalski/skills",
       "ref": "main",
       "path": "skills/write-swift",
-      "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
     },
     "skills/mattpocock-skills/ask-matt": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/ask-matt",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/claude-handoff": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/in-progress/claude-handoff",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/code-review": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/code-review",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/codebase-design": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/codebase-design",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/diagnosing-bugs": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/diagnosing-bugs",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/domain-modeling": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/domain-modeling",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/ea": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/in-progress/ea",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/git-guardrails-claude-code": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/misc/git-guardrails-claude-code",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/grill-me": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/productivity/grill-me",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/grill-with-docs": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/grill-with-docs",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/grilling": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/productivity/grilling",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/handoff": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/productivity/handoff",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/implement": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/implement",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/implement-spec": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/implement-spec",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/improve-codebase-architecture": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/improve-codebase-architecture",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/loop-me": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/in-progress/loop-me",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/mattpocock-prototype": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/prototype",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470",
       "renamedFrom": "prototype"
     },
     "skills/mattpocock-skills/migrate-to-shoehorn": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/misc/migrate-to-shoehorn",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/perfect-docs": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/in-progress/perfect-docs",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/pr": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/pr",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/research": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/research",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/retro": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/retro",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/scaffold-exercises": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/misc/scaffold-exercises",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/setup-matt-pocock-skills": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/setup-matt-pocock-skills",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/setup-ts-deep-modules": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/in-progress/setup-ts-deep-modules",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/software-factory": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/in-progress/software-factory",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/tdd": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/tdd",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/teach": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/productivity/teach",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/to-questionnaire": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/productivity/to-questionnaire",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/to-spec": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/to-spec",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/to-tickets": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/to-tickets",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/triage": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/triage",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/wait-what": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/productivity/wait-what",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/wayfinder": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/wayfinder",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/wizard": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/engineering/wizard",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/writing-beats": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/in-progress/writing-beats",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/writing-for-agents": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/productivity/writing-for-agents",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/writing-fragments": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/in-progress/writing-fragments",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     },
     "skills/mattpocock-skills/writing-shape": {
       "repo": "mattpocock/skills",
       "ref": "main",
       "path": "skills/in-progress/writing-shape",
-      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "commit": "a4351dd7ce7ab86cc94a183efb05abaccbae2470"
     }
   }
 }
